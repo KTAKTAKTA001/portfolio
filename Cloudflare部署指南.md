@@ -18,27 +18,24 @@
 
 ## 二、第 1 步：把代码传到 GitHub
 
+> ⚠️ **重要**：Git 仓库已经由 WorkBuddy 在 `portfolio/` 文件夹里初始化好了，
+> 23 个文件已提交到 `main` 分支。**不要用 New repository，要用 Add local repository。**
+
 ### 用 GitHub Desktop（图形化，最简单）
 
 1. 下载安装 GitHub Desktop：https://desktop.github.com
 2. 登录你的 GitHub 账号
-3. 点击 **File → New repository...**
-4. 填写：
-   - Name: `portfolio`
-   - Local path: 点击 Choose... 选择 `D:\KTA个人项目\2026作品集网站\wbd\portfolio`
-   - **不要勾选** "Initialize this repository with a README"
-   - Git ignore: None
-   - License: None
-5. 点击 **Create repository**
-6. 此时左侧会显示所有待提交文件（约 21 个）
-7. 左下角 Summary 填：`初始发布`
-8. 点击 **Commit to main**
-9. 点击上方蓝色按钮 **Publish repository**
-10. 在弹出窗口中：
-    - **不要勾选** "Keep this code private"（必须公开）
-    - 点击 **Publish repository**
+3. 点击 **File → Add local repository...**（注意是 Add，不是 New）
+4. 路径选择：`D:\KTA个人项目\2026作品集网站\wbd\portfolio`
+5. 点击 **Add repository**
+6. 此时左侧显示 "No changes"（因为已经提交过了），顶部有蓝色按钮 **Publish repository**
+7. 点击 **Publish repository**
+8. 在弹出窗口中：
+   - Name 保持 `portfolio`
+   - **不要勾选** "Keep this code private"（必须公开）
+   - 点击 **Publish repository**
 
-等待上传完成（3个视频文件较大，可能需要 3-5 分钟）。
+等待上传完成（3 个视频文件较大，可能需要 3-5 分钟）。
 
 ---
 
@@ -157,6 +154,9 @@ https://kris-portfolio.pages.dev
 ---
 
 ## 八、常见问题
+
+**Q: GitHub Desktop 打开仓库后看不到待提交文件？**
+A: 这是正常的。文件已经提交过了，所以显示 "No changes"。只有你修改文件后，这里才会显示改动。直接点 **Publish repository** 上传即可。
 
 **Q: 部署失败怎么办？**
 A: 在 Cloudflare Pages 项目里点 **Deployments** 标签查看日志，通常是 `works.js` 语法错误，检查逗号和引号。
